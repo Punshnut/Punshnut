@@ -1,6 +1,6 @@
 **Hi, I’m Jan 👋**
 
-I build intentional software and visual work — tools and systems that reduce noise and respect attention.
+I build intentional systems — hardware, software, and visual work that reduce noise and respect attention.
 
 For over a decade I've worked across disciplines: low-level systems (C, C#, Java), mobile (Android & iOS), networking, automation and robotics. Today I build across platforms and environments: embedded systems and hardware interfaces, desktop (macOS, Windows, Linux), mobile and the web. I choose platforms deliberately, guided by the work and free from ecosystem loyalty.
 
