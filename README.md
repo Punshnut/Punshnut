@@ -1,11 +1,12 @@
-**Hi, I’m Jan 👋**
+**Hi, I'm Jan 👋**
 
-I build intentional systems — hardware, software, and visual work that reduce noise and respect attention.
+I develop intentional systems across embedded hardware and interfaces, desktop platforms including macOS, Windows and Linux, mobile and the web. My background spans more than a decade in low-level development with C, C# and Java, Android and iOS, networking, automation and robotics. Platform decisions follow the requirements of the work, independent of any single ecosystem. I own architecture and technical direction, supported by AI-assisted development where it adds value.
 
-For over a decade I've worked across disciplines: low-level systems (C, C#, Java), mobile (Android & iOS), networking, automation and robotics. Today I build across platforms and environments: embedded systems and hardware interfaces, desktop (macOS, Windows, Linux), mobile and the web. I choose platforms deliberately, guided by the work and free from ecosystem loyalty.
+**Principles**
 
-Good software doesn't demand attention. It supports focus, reduces friction, and quietly does its job. No analytics, telemetry or tracking. Apps don't phone home. Updates are optional via Sparkle (GitHub releases), and network access can be fully blocked without affecting functionality. AI code completion is part of my workflow while architecture, structure and direction remain mine.
+- Privacy by default: no analytics, telemetry or tracking. Applications do not phone home.
+- User control: updates are optional and delivered via Sparkle and GitHub releases. Network access can be blocked without affecting functionality.
 
-Alongside software, I work as a freelance filmmaker and photographer, guided by kindness, creativity and inclusion. Time spent outdoors across different climates and landscapes, along with years spent thinking about infrastructure and urban planning, shapes how I think about systems: resilient, adaptive, minimal and intentional.
+Further work, including film and photography, at [feuerbacher.me](https://feuerbacher.me).
 
 **Clarity over noise. Depth over hype. Intention over volume.**
