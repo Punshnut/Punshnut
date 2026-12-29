@@ -5,7 +5,7 @@ I develop intentional systems across embedded hardware and interfaces, desktop p
 **Principles**
 
 - Privacy by default: no analytics, telemetry or tracking. Applications do not phone home.
-- User control: updates are optional and delivered via Sparkle and GitHub releases. Network access can be blocked without affecting functionality.
+- User control: updates are optional and delivered via GitHub releases (Sparkle on macOS). Network access can be blocked without affecting functionality.
 
 Further work, including film and photography, at [feuerbacher.me](https://feuerbacher.me).
 
